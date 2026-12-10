@@ -38,10 +38,10 @@ To capture transcriptional differences, the top 15 highest-variance mRNA genes a
 
 ## 3. Machine Learning: 5-Year Survival Prediction
 
-To prevent censoring bias, patients still alive with less than 60 months of follow-up were excluded from the binary 5-year survival endpoint. Two regularized **Random Forest** pipelines (median/most-frequent imputation + one-hot encoding inside an 80/20 stratified train/test split to prevent data leakage) were compared:
+To prevent censoring bias, patients still alive with less than 60 months of follow-up were excluded from the binary 5-year survival endpoint, leaving **1,843 patients** (**77.6%** 5-year survival rate). Two regularized **Random Forest** pipelines (median/most-frequent imputation + one-hot encoding inside an 80/20 stratified train/test split to prevent data leakage) were compared:
 
-- **Clinical Features Only (Test ROC-AUC):** `[paste Clinical AUC]`
-- **Clinical + Top 50 mRNA + Top 20 Mutations (Test ROC-AUC):** `[paste Clinical + Genomic AUC]`
+- **Clinical Features Only (Test ROC-AUC):** `0.782`
+- **Clinical + Top 50 mRNA + Top 20 Mutations (Test ROC-AUC):** `0.788`
 
 <img src="ml_roc_curve_comparison.png" width="650">
 
