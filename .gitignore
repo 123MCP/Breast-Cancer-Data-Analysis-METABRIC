@@ -1,0 +1,15 @@
+# Local environment & caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw dataset (download from Kaggle / cBioPortal; see README)
+data/
+*.csv
+*.csv.zip
+metabric_charts.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
